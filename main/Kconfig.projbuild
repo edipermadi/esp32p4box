@@ -1,0 +1,11 @@
+menu "Music Box"
+
+    config MUSICBOX_SCREENSHOT
+        bool "Serial screenshot command"
+        default y
+        select LV_USE_SNAPSHOT
+        help
+            Send 'S' on the console UART to dump the screen as zlib-compressed
+            RGB565 in base64 text. Fetch it with tools/screenshot.py.
+
+endmenu
