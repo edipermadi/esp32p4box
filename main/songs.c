@@ -97,8 +97,23 @@ void songs_init(void)
     BUILTIN(brahms_lullaby, "Brahms Lullaby");
     BUILTIN(minuet_in_g, "Minuet in G");
     BUILTIN(gymnopedie_1, "Gymnopedie No. 1");
-    BUILTIN(moonlight, "Moonlight Sonata");
-    BUILTIN(gnossienne_1, "Gnossienne No. 1");
+    BUILTIN(scarborough_fair, "Scarborough Fair");
+    BUILTIN(greensleeves, "Greensleeves");
+    BUILTIN(silent_night, "Silent Night");
+    BUILTIN(swan_lake, "Swan Lake");
+    BUILTIN(going_home, "Going Home");
+    BUILTIN(joy_to_the_world, "Joy to the World");
+    BUILTIN(frere_jacques, "Frere Jacques (round)");
+    BUILTIN(jingle_bells, "Jingle Bells");
+    BUILTIN(deck_the_halls, "Deck the Halls");
+    BUILTIN(we_wish_you, "We Wish You a Merry Christmas");
+    BUILTIN(happy_birthday, "Happy Birthday");
+    BUILTIN(mountain_king, "Hall of the Mountain King");
+    BUILTIN(blue_danube, "The Blue Danube");
+    BUILTIN(row_your_boat, "Row Row Row Your Boat (round)");
+    BUILTIN(yankee_doodle, "Yankee Doodle");
+    BUILTIN(london_bridge, "London Bridge");
+    BUILTIN(mary_lamb, "Mary Had a Little Lamb");
 
     if (bsp_sdcard_mount() == ESP_OK) {
         scan_dir(BSP_SD_MOUNT_POINT);
